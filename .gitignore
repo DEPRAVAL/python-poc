@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.env
+*.venv
+.venv
+venv/
+ENV/
+env/
+
+# Visual Studio Code
+.vscode/
+
+# pytest
+.cache/
+
+# task storage
+tasks.json
